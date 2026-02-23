@@ -1,0 +1,6 @@
+# Опциональные зависимости
+# windnd — поддержка Drag & Drop в Windows (pip install windnd)
+windnd; sys_platform == "win32"
+
+# Для сборки в .exe (опционально)
+# pyinstaller
